@@ -1,0 +1,3 @@
+- [ ] Agregar consulta en vistas/especialidad.php para obtener idpersona del usuario logueado usando $_SESSION['idusuario']
+- [ ] Agregar botón "Ver Mi Ficha" en vistas/especialidad.php que enlace a reportes/ficha.php?idpersona=el_idpersona
+- [ ] Verificar que el botón funcione correctamente y genere el PDF de la ficha del paciente
